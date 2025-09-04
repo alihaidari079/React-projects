@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* @theme {
+    --color-brand: red;
+    --p-74: 24px;
+} */
+
+@theme {
+  --color-brand: #1e40af; /* new theme color */
+  --spacing-72: 18rem;    /* new spacing */
+}
+.card {
+  @apply bg-white rounded overflow-hidden shadow-md relative hover:shadow-lg transition ease-out duration-500
+}
+.badge {
+  @apply bg-green-500 text-black font-bold rounded-full p-2 uppercase absolute top-0 ml-2 mt-2
+}
+.btn {
+  @apply rounded-full tracking-wider py-2 px-3 uppercase text-xs font-bold cursor-pointer
+}
